@@ -1,0 +1,6 @@
+{
+  "name": "KANTH",
+  "description": "KANTH — Your Thinking Partner. A distinctive dark-themed AI chatbot workspace powered by Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
